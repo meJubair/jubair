@@ -11,7 +11,7 @@
 // Theme before first paint: saved choice wins, else system preference.
 (function(){try{var t=localStorage.getItem("jubair-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==="light"?"#f7f5f0":"#0b0f14";}catch(e){document.documentElement.dataset.theme="dark";}})();
 </script>
-<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/styles.css?v=3">
 </head>
 <body>
 <main class="chooser">

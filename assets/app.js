@@ -36,6 +36,10 @@
   }
 
 
+  // Sticky CTA appears only after scrolling past the hero.
+  function onScroll(){document.body.classList.toggle("scrolled",window.scrollY>520);}
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+
   // Mobile navigation toggle
   var burger = document.querySelector(".burger");
   var nav = document.querySelector(".nav nav");
