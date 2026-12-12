@@ -21,7 +21,7 @@
 // Theme before first paint: saved choice wins, else system preference.
 (function(){try{var t=localStorage.getItem("jubair-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==="light"?"#f7f5f0":"#0b0f14";}catch(e){document.documentElement.dataset.theme="dark";}})();
 </script>
-<link rel="stylesheet" href="../assets/styles.css?v=3">
+<link rel="stylesheet" href="../assets/styles.css?v=4">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Jubair H. — Web Development","url":"https://jubair.me/EN/","areaServed":"Finland","address":{"@type":"PostalAddress","addressLocality":"Helsinki","addressCountry":"FI"},"sameAs":["https://github.com/meJubair"]}
 </script>
@@ -60,6 +60,7 @@
         <span>You own domain &amp; site</span>
         <span>Reply within 1 business day</span>
       </div>
+      <p class="hero-offer">New Year Launch Offer until 31 Jan 2027 — websites from €349 excl. VAT, free homepage demo before paying</p>
     </div>
   </div>
 
@@ -93,64 +94,105 @@
   <section id="pricing" class="alt">
     <div class="wrap">
       <h2>Fixed-price packages</h2>
-      <p class="sub">Clear starting prices, agreed in writing before work begins. No hourly meter running.</p>
+      <p class="sub">Clear prices, agreed in writing before work begins. No hourly meter running.</p>
+      <div class="offer-banner">
+        <h3>New Year Launch Offer — until 31 January 2027</h3>
+        <p>Limited project slots. Launch prices below, with normal prices shown clearly. Includes a free homepage demo before you pay anything.</p>
+      </div>
       <div class="grid c4">
         <article class="card">
           <span class="tag">Start</span>
           <h3>Landing page</h3>
-          <div class="from">From</div>
-          <div class="price">€490</div>
+          <div class="launch-label">Launch offer</div>
+          <div class="price">€349</div>
+          <div class="normal-price">Normally <s>€490</s></div>
           <ul>
-            <li>One strong page that sells</li>
-            <li>Mobile-first design</li>
-            <li>Contact &amp; WhatsApp buttons</li>
-            <li>Basic SEO + SSL</li>
+            <li>1 page, up to 6 sections</li>
+            <li>Mobile-first, light &amp; dark theme</li>
+            <li>Contact form + WhatsApp/call buttons</li>
+            <li>Google Maps &amp; opening hours</li>
+            <li>Live in 7 days</li>
           </ul>
+          <details class="included"><summary>See everything included</summary><ul>
+            <li>Hero, services, about, prices, reviews and contact sections</li>
+            <li>Basic SEO: titles, descriptions, sitemap and Search Console setup</li>
+            <li>English or Finnish included; second language +€150</li>
+            <li>Secure HTTPS / SSL</li>
+            <li>2 revision rounds</li>
+            <li>Free homepage demo before paying</li>
+          </ul></details>
           <a class="btn ghost" href="#contact">Ask for quote</a>
         </article>
         <article class="card featured">
           <span class="badge">Most popular</span>
           <span class="tag">Business</span>
           <h3>Business website</h3>
-          <div class="from">From</div>
-          <div class="price">€990</div>
+          <div class="launch-label">Launch offer</div>
+          <div class="price">€690</div>
+          <div class="normal-price">Normally <s>€990</s></div>
           <ul>
             <li>Up to 5 pages</li>
-            <li>Services, pricing, gallery</li>
-            <li>Google Maps &amp; reviews link</li>
-            <li>SEO basics + analytics</li>
-            <li>2 revision rounds</li>
+            <li>Everything in Landing page</li>
+            <li>English and Finnish included</li>
+            <li>Copy polishing from your notes</li>
+            <li>Live in 7–10 days</li>
           </ul>
+          <details class="included"><summary>See everything included</summary><ul>
+            <li>Home, services, about, gallery/prices and contact pages</li>
+            <li>Google Business Profile setup or check</li>
+            <li>Photo gallery, price list and FAQ section</li>
+            <li>Basic SEO, sitemap, Search Console and secure HTTPS</li>
+            <li>2 revision rounds</li>
+            <li>Free homepage demo before paying</li>
+          </ul></details>
           <a class="btn" href="#contact">Ask for quote</a>
         </article>
         <article class="card">
           <span class="tag">Website + tool</span>
           <h3>Site + calculator / booking</h3>
-          <div class="from">From</div>
-          <div class="price">€1,490</div>
+          <div class="launch-label">Launch offer</div>
+          <div class="price">€990</div>
+          <div class="normal-price">Normally <s>€1,490</s></div>
           <ul>
-            <li>Everything in Business</li>
-            <li>Price calculator or booking form</li>
-            <li>Quote requests to your email</li>
-            <li>Built to save you time</li>
+            <li>Everything in Business website</li>
+            <li>One custom tool included</li>
+            <li>Enquiries to email / WhatsApp</li>
+            <li>Basic training included</li>
+            <li>3 revision rounds</li>
           </ul>
+          <details class="included"><summary>See everything included</summary><ul>
+            <li>Choose one: price calculator, quote form, booking form, cost estimator or simple dashboard</li>
+            <li>Tool designed around your prices and way of working</li>
+            <li>Enquiry notifications to your email or WhatsApp</li>
+            <li>Basic training: how to update prices and texts</li>
+            <li>Free homepage demo before paying</li>
+          </ul></details>
           <a class="btn ghost" href="#contact">Ask for quote</a>
         </article>
         <article class="card">
           <span class="tag">Care plan</span>
           <h3>Hosting &amp; care</h3>
-          <div class="from">From</div>
-          <div class="price">€29<small>/month</small></div>
+          <div class="launch-label">First year</div>
+          <div class="price">€19<small>/month</small></div>
+          <div class="normal-price">Normally <s>€29/month</s></div>
           <ul>
-            <li>Hosting &amp; SSL handled</li>
-            <li>Updates &amp; backups</li>
-            <li>Small text/image changes</li>
+            <li>Hosting, SSL &amp; domain help</li>
+            <li>Backups, security &amp; uptime checks</li>
+            <li>Small changes up to 30 min/month</li>
             <li>Cancel any time</li>
           </ul>
+          <details class="included"><summary>See everything included</summary><ul>
+            <li>Hosting and SSL handled for you</li>
+            <li>Domain management help — domain stays registered to you</li>
+            <li>Backups, security checks and uptime monitoring</li>
+            <li>Small text/photo changes up to 30 minutes per month</li>
+            <li>Site and domain remain yours; no lock-in</li>
+          </ul></details>
           <a class="btn ghost" href="#contact">Ask for quote</a>
         </article>
       </div>
-      <p class="vat">Prices excl. VAT (alv 0%). Final fixed price is confirmed in writing before work starts — the price we agree is the price you pay.</p>
+      <p class="vat">All prices excl. VAT (alv 0%). New Year Launch Offer ends 31 January 2027 and project slots are limited. Final fixed price is confirmed in writing before work starts — the price we agree is the price you pay.</p>
+      <div class="not-included"><b>Not included, stated openly:</b> domain registration fee (at cost), paid stock photos, online shop payments, logo design and ads management. Anything extra is quoted separately before work starts.</div>
     </div>
   </section>
 
@@ -168,6 +210,20 @@
         <div><b>You own everything</b> — domain, site and content are yours</div>
         <div><b>Plain-language handover</b> — I show you how it works, in English or Finnish</div>
       </div>
+    </div>
+  </section>
+
+  <section id="design">
+    <div class="wrap">
+      <h2>Custom design, not a ready-made template</h2>
+      <p class="sub">No ready-made templates. Every site is designed for your business — your colours, photos, services and customers. I start from my own proven layout system, so it stays fast and reliable, then customise the design, sections and texts for you.</p>
+      <div class="checks">
+        <div><b>One strong design direction</b> — not five weak options to choose from</div>
+        <div><b>Real homepage demo first</b> — see your own business on the design before paying</div>
+        <div><b>Your feedback, then revisions</b> — colours, sections, photos and wording adjusted with you</div>
+        <div><b>Built from the approved demo</b> — no surprise redesign at the end</div>
+      </div>
+      <p class="vat"><b>Custom design. Proven structure. Fixed price. Demo first.</b></p>
     </div>
   </section>
 
@@ -204,11 +260,11 @@
       <h2>Common questions</h2>
       <p class="sub">Short answers. Anything else, just ask.</p>
       <div class="faq">
-        <details><summary>How much does a website cost in total?</summary><p>Packages start at €490 excl. VAT for a landing page and €990 for a business site. Your fixed quote depends on pages and features, and is confirmed in writing before work starts.</p></details>
+        <details><summary>How much does a website cost in total?</summary><p>During the New Year Launch Offer until 31 January 2027, packages start at €349 excl. VAT for a landing page and €690 for a business site (normally €490 and €990). A free homepage demo is included before paying. Your fixed quote depends on pages and features, and is confirmed in writing before work starts.</p></details>
         <details><summary>How long does it take?</summary><p>Most sites are live within 7 days of the agreed start, with a design preview in about 3 days. Larger tools can take longer — the delivery date is in your quote.</p></details>
         <details><summary>Who writes the text and takes photos?</summary><p>You know your business best, so rough text from you is ideal — I polish it into clear web copy in English or Finnish. Phone photos are usually fine; I will tell you honestly if better images would help.</p></details>
         <details><summary>Do I own my website and domain?</summary><p>Yes. The domain is registered to you and the site files are yours. If you ever move to another developer, everything goes with you.</p></details>
-        <details><summary>What if I need changes later?</summary><p>Small changes are included in the €29/month care plan, or billed at a fixed price agreed per change. No retainer is required.</p></details>
+        <details><summary>What if I need changes later?</summary><p>Small changes are included in the care plan (€19/month for the first year during the launch offer, normally €29/month), or billed at a fixed price agreed per change. No retainer is required.</p></details>
         <details><summary>Can you fix or rebuild my current site?</summary><p>Yes — including sites with broken SSL, slow loading or outdated design. Send me the address and I will tell you plainly what it needs and what it costs.</p></details>
       </div>
     </div>
@@ -255,7 +311,7 @@
   </div>
 </footer>
 <a class="btn sticky-cta" href="#contact">Get a fixed quote</a>
-<script src="../assets/app.js?v=3" defer></script>
+<script src="../assets/app.js?v=4" defer></script>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>

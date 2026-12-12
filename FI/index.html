@@ -21,7 +21,7 @@
 // Theme before first paint: saved choice wins, else system preference.
 (function(){try{var t=localStorage.getItem("jubair-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==="light"?"#f7f5f0":"#0b0f14";}catch(e){document.documentElement.dataset.theme="dark";}})();
 </script>
-<link rel="stylesheet" href="../assets/styles.css?v=3">
+<link rel="stylesheet" href="../assets/styles.css?v=4">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Jubair H. — Verkkosivut","url":"https://jubair.me/FI/","areaServed":"Finland","address":{"@type":"PostalAddress","addressLocality":"Helsinki","addressCountry":"FI"},"sameAs":["https://github.com/meJubair"]}
 </script>
@@ -60,6 +60,7 @@
         <span>Domain ja sivut ovat sinun</span>
         <span>Vastaus yhden arkipäivän kuluessa</span>
       </div>
+      <p class="hero-offer">Uuden vuoden tarjous 31.1.2027 asti — verkkosivut alkaen 349 € (alv 0 %), maksuton etusivudemo ennen maksua</p>
     </div>
   </div>
 
@@ -93,64 +94,105 @@
   <section id="hinnat" class="alt">
     <div class="wrap">
       <h2>Selkeät paketit kiinteällä hinnalla</h2>
-      <p class="sub">Selkeät lähtöhinnat, jotka sovitaan kirjallisesti ennen työn aloitusta. Ei juoksevaa tuntimittaria.</p>
+      <p class="sub">Selkeät hinnat, jotka sovitaan kirjallisesti ennen työn aloitusta. Ei juoksevaa tuntimittaria.</p>
+      <div class="offer-banner">
+        <h3>Uuden vuoden tarjous — voimassa 31.1.2027 asti</h3>
+        <p>Rajoitettu määrä projektipaikkoja. Tarjoushinnat alla, normaalihinnat selkeästi näkyvissä. Maksuton etusivudemo ennen kuin maksat mitään.</p>
+      </div>
       <div class="grid c4">
         <article class="card">
           <span class="tag">Aloitus</span>
           <h3>Laskeutumissivu</h3>
-          <div class="from">Alkaen</div>
-          <div class="price">490 €</div>
+          <div class="launch-label">Tarjoushinta</div>
+          <div class="price">349 €</div>
+          <div class="normal-price">Normaalisti <s>490 €</s></div>
           <ul>
-            <li>Yksi vahva myyvä sivu</li>
-            <li>Mobiiliystävällinen ulkoasu</li>
-            <li>Yhteys- ja WhatsApp-painikkeet</li>
-            <li>Hakukoneperusteet + SSL</li>
+            <li>1 sivu, enintään 6 osiota</li>
+            <li>Mobiiliystävällinen, vaalea ja tumma teema</li>
+            <li>Yhteyslomake sekä WhatsApp- ja soittonapit</li>
+            <li>Google Maps ja aukioloajat</li>
+            <li>Valmista 7 päivässä</li>
           </ul>
+          <details class="included"><summary>Katso kaikki sisältyvät</summary><ul>
+            <li>Esittely-, palvelut-, tietoa-, hinnat-, arvostelut- ja yhteysosiot</li>
+            <li>Hakukoneperusteet: otsikot, kuvaukset, sivukartta ja Search Console</li>
+            <li>Suomi tai englanti sisältyy; toinen kieli +150 €</li>
+            <li>Turvallinen HTTPS / SSL</li>
+            <li>2 korjauskierrosta</li>
+            <li>Maksuton etusivudemo ennen maksua</li>
+          </ul></details>
           <a class="btn ghost" href="#yhteys">Pyydä tarjous</a>
         </article>
         <article class="card featured">
           <span class="badge">Suosituin</span>
           <span class="tag">Yritys</span>
           <h3>Yrityksen verkkosivut</h3>
-          <div class="from">Alkaen</div>
-          <div class="price">990 €</div>
+          <div class="launch-label">Tarjoushinta</div>
+          <div class="price">690 €</div>
+          <div class="normal-price">Normaalisti <s>990 €</s></div>
           <ul>
             <li>Enintään 5 sivua</li>
-            <li>Palvelut, hinnat, kuvagalleria</li>
-            <li>Google Maps ja arvostelut</li>
-            <li>Hakukoneperusteet + kävijäseuranta</li>
-            <li>2 korjauskierrosta</li>
+            <li>Kaikki Laskeutumissivusta</li>
+            <li>Suomi ja englanti sisältyvät</li>
+            <li>Tekstien hionta muistiinpanoistasi</li>
+            <li>Valmista 7–10 päivässä</li>
           </ul>
+          <details class="included"><summary>Katso kaikki sisältyvät</summary><ul>
+            <li>Etusivu, palvelut, tietoa, kuvagalleria/hinnat ja yhteystiedot</li>
+            <li>Google-yritysprofiilin luonti tai tarkistus</li>
+            <li>Kuvagalleria, hinnasto ja usein kysytyt kysymykset</li>
+            <li>Hakukoneperusteet, sivukartta, Search Console ja HTTPS</li>
+            <li>2 korjauskierrosta</li>
+            <li>Maksuton etusivudemo ennen maksua</li>
+          </ul></details>
           <a class="btn" href="#yhteys">Pyydä tarjous</a>
         </article>
         <article class="card">
           <span class="tag">Sivut + työkalu</span>
           <h3>Sivut + laskuri / ajanvaraus</h3>
-          <div class="from">Alkaen</div>
-          <div class="price">1 490 €</div>
+          <div class="launch-label">Tarjoushinta</div>
+          <div class="price">990 €</div>
+          <div class="normal-price">Normaalisti <s>1 490 €</s></div>
           <ul>
-            <li>Kaikki Yritys-paketista</li>
-            <li>Hintalaskuri tai ajanvarauslomake</li>
-            <li>Tarjouspyynnöt sähköpostiisi</li>
-            <li>Säästää aikaasi joka päivä</li>
+            <li>Kaikki Yrityksen verkkosivuista</li>
+            <li>Yksi räätälöity työkalu sisältyy</li>
+            <li>Yhteydenotot sähköpostiin / WhatsAppiin</li>
+            <li>Perusopastus sisältyy</li>
+            <li>3 korjauskierrosta</li>
           </ul>
+          <details class="included"><summary>Katso kaikki sisältyvät</summary><ul>
+            <li>Valitse yksi: hintalaskuri, tarjouslomake, ajanvaraus, kustannusarvio tai yksinkertainen näkymä</li>
+            <li>Työkalu suunnitellaan hintojesi ja työtapasi mukaan</li>
+            <li>Ilmoitukset yhteydenotoista sähköpostiisi tai WhatsAppiisi</li>
+            <li>Perusopastus: hintojen ja tekstien päivittäminen</li>
+            <li>Maksuton etusivudemo ennen maksua</li>
+          </ul></details>
           <a class="btn ghost" href="#yhteys">Pyydä tarjous</a>
         </article>
         <article class="card">
           <span class="tag">Ylläpito</span>
           <h3>Hosting ja ylläpito</h3>
-          <div class="from">Alkaen</div>
-          <div class="price">29 €<small>/kk</small></div>
+          <div class="launch-label">Ensimmäinen vuosi</div>
+          <div class="price">19 €<small>/kk</small></div>
+          <div class="normal-price">Normaalisti <s>29 €/kk</s></div>
           <ul>
-            <li>Hosting ja SSL hoidettuna</li>
-            <li>Päivitykset ja varmuuskopiot</li>
-            <li>Pienet teksti- ja kuvamuutokset</li>
+            <li>Hosting, SSL ja domain-apu</li>
+            <li>Varmuuskopiot, tietoturva ja käytettävyys</li>
+            <li>Pienet muutokset 30 min/kk</li>
             <li>Peruttavissa milloin tahansa</li>
           </ul>
+          <details class="included"><summary>Katso kaikki sisältyvät</summary><ul>
+            <li>Hosting ja SSL hoidetaan puolestasi</li>
+            <li>Apu domainin hallintaan — domain pysyy sinun nimissäsi</li>
+            <li>Varmuuskopiot, tietoturvatarkistukset ja käytettävyyden seuranta</li>
+            <li>Pienet teksti- ja kuvamuutokset enintään 30 minuuttia kuukaudessa</li>
+            <li>Sivut ja domain pysyvät sinun; ei lukitusta</li>
+          </ul></details>
           <a class="btn ghost" href="#yhteys">Pyydä tarjous</a>
         </article>
       </div>
-      <p class="vat">Hinnat alv 0 %. Lopullinen kiinteä hinta vahvistetaan kirjallisesti ennen työn aloitusta — sovittu hinta on se, jonka maksat.</p>
+      <p class="vat">Kaikki hinnat alv 0 %. Uuden vuoden tarjous päättyy 31.1.2027 ja projektipaikkoja on rajoitetusti. Lopullinen kiinteä hinta vahvistetaan kirjallisesti ennen työn aloitusta — sovittu hinta on se, jonka maksat.</p>
+      <div class="not-included"><b>Ei sisälly, avoimesti kerrottuna:</b> domainin rekisteröintimaksu (omakustannushintaan), maksulliset kuvapankkikuvat, verkkokaupan maksut, logon suunnittelu ja mainonnan hallinta. Lisätyöt tarjotaan erikseen ennen työn aloitusta.</div>
     </div>
   </section>
 
@@ -168,6 +210,20 @@
         <div><b>Omistat kaiken</b> — domain, sivut ja sisältö ovat sinun</div>
         <div><b>Selkeä luovutus</b> — näytän miten sivut toimivat, suomeksi tai englanniksi</div>
       </div>
+    </div>
+  </section>
+
+  <section id="ulkoasu">
+    <div class="wrap">
+      <h2>Räätälöity ulkoasu, ei valmispohja</h2>
+      <p class="sub">Ei valmispohjia. Jokainen sivusto suunnitellaan yrityksellesi — väreihisi, kuviisi, palveluihisi ja asiakkaillesi. Aloitan omasta koetellusta rakennejärjestelmästäni, joten sivut pysyvät nopeina ja luotettavina, ja räätälöin ulkoasun, osiot ja tekstit sinulle.</p>
+      <div class="checks">
+        <div><b>Yksi vahva ulkoasusuunta</b> — ei viittä heikkoa vaihtoehtoa valittavaksi</div>
+        <div><b>Oikea etusivudemo ensin</b> — näet oman yrityksesi ulkoasussa ennen maksua</div>
+        <div><b>Palaute ja korjaukset</b> — värit, osiot, kuvat ja tekstit hiotaan kanssasi</div>
+        <div><b>Valmis sivusto hyväksytystä demosta</b> — ei yllätysuudistusta lopussa</div>
+      </div>
+      <p class="vat"><b>Räätälöity ulkoasu. Koeteltu rakenne. Kiinteä hinta. Demo ensin.</b></p>
     </div>
   </section>
 
@@ -204,11 +260,11 @@
       <h2>Usein kysyttyä</h2>
       <p class="sub">Lyhyet vastaukset. Muut kysymykset, kysy rohkeasti.</p>
       <div class="faq">
-        <details><summary>Mitä verkkosivut maksavat yhteensä?</summary><p>Paketit alkavat 490 eurosta (alv 0 %) laskeutumissivulle ja 990 eurosta yrityssivuille. Kiinteä tarjouksesi riippuu sivujen määrästä ja ominaisuuksista, ja se vahvistetaan kirjallisesti ennen työn aloitusta.</p></details>
+        <details><summary>Mitä verkkosivut maksavat yhteensä?</summary><p>Uuden vuoden tarjouksessa 31.1.2027 asti paketit alkavat 349 eurosta (alv 0 %) laskeutumissivulle ja 690 eurosta yrityssivuille (normaalisti 490 € ja 990 €). Maksuton etusivudemo sisältyy ennen maksua. Kiinteä tarjouksesi riippuu sivujen määrästä ja ominaisuuksista, ja se vahvistetaan kirjallisesti ennen työn aloitusta.</p></details>
         <details><summary>Kuinka kauan työ kestää?</summary><p>Useimmat sivut ovat julki 7 päivän kuluessa sovitusta aloituksesta, ja ulkoasun esikatselu on valmis noin 3 päivässä. Laajemmat työkalut voivat kestää kauemmin — valmistumispäivä on tarjouksessasi.</p></details>
         <details><summary>Kuka kirjoittaa tekstit ja ottaa kuvat?</summary><p>Tunnet yrityksesi parhaiten, joten raakateksti sinulta on paras lähtökohta — minä hiot sen selkeäksi verkkotekstiksi suomeksi tai englanniksi. Puhelinkuvat riittävät yleensä hyvin; kerron rehellisesti, jos paremmat kuvat auttaisivat.</p></details>
         <details><summary>Omistanko sivuni ja domainini?</summary><p>Kyllä. Domain rekisteröidään sinulle ja sivujen tiedostot ovat sinun. Jos vaihdat joskus tekijää, kaikki siirtyy mukanasi.</p></details>
-        <details><summary>Entä jos tarvitsen muutoksia myöhemmin?</summary><p>Pienet muutokset kuuluvat 29 €/kk ylläpitopakettiin, tai ne laskutetaan kiinteällä hinnalla muutos kerrallaan. Ylläpitosopimus ei ole pakollinen.</p></details>
+        <details><summary>Entä jos tarvitsen muutoksia myöhemmin?</summary><p>Pienet muutokset kuuluvat ylläpitopakettiin (tarjouksessa 19 €/kk ensimmäisen vuoden, normaalisti 29 €/kk), tai ne laskutetaan kiinteällä hinnalla muutos kerrallaan. Ylläpitosopimus ei ole pakollinen.</p></details>
         <details><summary>Voitko korjata tai uudistaa nykyiset sivuni?</summary><p>Kyllä — myös sivut, joilla on rikki oleva SSL, hidas latautuminen tai vanhentunut ulkoasu. Lähetä osoite, niin kerron suoraan mitä sivut tarvitsevat ja mitä se maksaa.</p></details>
       </div>
     </div>
@@ -255,7 +311,7 @@
   </div>
 </footer>
 <a class="btn sticky-cta" href="#yhteys">Pyydä kiinteä tarjous</a>
-<script src="../assets/app.js?v=3" defer></script>
+<script src="../assets/app.js?v=4" defer></script>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
