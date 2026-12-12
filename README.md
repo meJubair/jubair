@@ -11,7 +11,9 @@ dependencies, system fonts only.
 - `FI/index.html` — Finnish page (same sections, natural Finnish copy)
 - `assets/styles.css` — shared styles, mobile-first, sticky mobile CTA
 - `assets/app.js` — mobile nav + quote-form message composer
-- `404.html`, `sitemap.xml`, `robots.txt`, `CNAME` (jubair.me)
+- `404.html`, `sitemap.xml`, `robots.txt`
+- No `CNAME` file for now — custom domain to be added later, so the
+  GitHub Pages preview at `mejubair.github.io/jubair/` does not redirect.
 
 ## Before going live — TODOs for Jubair
 
@@ -28,11 +30,13 @@ dependencies, system fonts only.
    care plan €29/month. Edit in both `EN/index.html` and `FI/index.html`
    (keep them in sync).
 
-## Deployment (GitHub Pages + custom domain)
+## Deployment (GitHub Pages, custom domain later)
 
 1. Repo Settings → Pages → Deploy from branch `main`, folder `/ (root)`.
-2. The `CNAME` file already contains `jubair.me`; set the custom domain
-   in Pages settings and tick **Enforce HTTPS** once the certificate is ready.
+   Preview: `https://mejubair.github.io/jubair/`
+2. Custom domain to be added later: add a `CNAME` file containing
+   `jubair.me`, set the custom domain in Pages settings and tick
+   **Enforce HTTPS** once the certificate is ready.
 3. DNS at the domain registrar:
    - Apex `jubair.me`: A records to GitHub Pages
      `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
