@@ -15,4 +15,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://jubair.me/EN/"/>
     <xhtml:link rel="alternate" hreflang="fi" href="https://jubair.me/FI/"/>
   </url>
+  <url>
+    <loc>https://jubair.me/EN/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jubair.me/EN/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://jubair.me/FI/tietosuoja.html"/>
+  </url>
+  <url>
+    <loc>https://jubair.me/FI/tietosuoja.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jubair.me/EN/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://jubair.me/FI/tietosuoja.html"/>
+  </url>
 </urlset>
