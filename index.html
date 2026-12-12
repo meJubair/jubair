@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jubair H. — Websites for Small Businesses in Finland | jubair.me</title>
+<meta name="description" content="Fast, affordable websites for small businesses in Finland. Fixed price, live in 7 days. Verkkosivut pienyrityksille Suomessa, kiinteä hinta, valmista 7 päivässä.">
+<link rel="canonical" href="https://jubair.me/">
+<link rel="alternate" hreflang="en" href="https://jubair.me/EN/">
+<link rel="alternate" hreflang="fi" href="https://jubair.me/FI/">
+<link rel="alternate" hreflang="x-default" href="https://jubair.me/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jubair H. — Websites for Small Businesses in Finland">
+<meta property="og:description" content="Fixed price, live in 7 days, no agency overhead. Kiinteä hinta, valmista 7 päivässä.">
+<meta property="og:url" content="https://jubair.me/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b0f14'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial' font-weight='bold' fill='%23ffb020' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<main class="chooser">
+  <div class="box">
+    <span class="eyebrow"><b>●</b> Helsinki, Finland</span>
+    <h1>Websites for small businesses.<br>Verkkosivut pienyrityksille.</h1>
+    <p id="suggest">Fixed price, live in 7 days. · Kiinteä hinta, valmista 7 päivässä.<br>Choose your language · Valitse kieli</p>
+    <div class="lang-cards">
+      <a href="EN/" hreflang="en" lang="en"><span class="big">English</span><span class="small">Websites from €490 · Live in 7 days</span></a>
+      <a href="FI/" hreflang="fi" lang="fi"><span class="big">Suomeksi</span><span class="small">Verkkosivut alkaen 490 € · Valmista 7 päivässä</span></a>
+    </div>
+  </div>
+</main>
+<script>
+// Suggest (never force) the visitor's language by highlighting that card.
+(function () {
+  var fi = (navigator.language || "").toLowerCase().indexOf("fi") === 0;
+  var cards = document.querySelectorAll(".lang-cards a");
+  var pick = fi ? cards[1] : cards[0];
+  if (pick) pick.style.borderColor = "var(--accent)";
+})();
+</script>
+</body>
+</html>
