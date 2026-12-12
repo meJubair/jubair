@@ -2,6 +2,40 @@
 (function () {
   "use strict";
 
+  // Theme toggle: saved choice wins, else system preference (set pre-paint in <head>).
+  var rootEl = document.documentElement;
+  var toggleBtn = document.querySelector(".theme-toggle");
+  function applyTheme(t, save) {
+    rootEl.dataset.theme = t;
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = t === "light" ? "#f7f5f0" : "#0b0f14";
+    if (toggleBtn) {
+      var toLight = t !== "light";
+      toggleBtn.setAttribute("aria-pressed", t === "light" ? "true" : "false");
+      toggleBtn.setAttribute("aria-label", toLight ? toggleBtn.dataset.ariaLight : toggleBtn.dataset.ariaDark);
+      var lbl = toggleBtn.querySelector(".tt-label");
+      if (lbl) lbl.textContent = toLight ? toggleBtn.dataset.labelLight : toggleBtn.dataset.labelDark;
+    }
+    if (save) { try { localStorage.setItem("jubair-theme", t); } catch (e) {} }
+  }
+  applyTheme(rootEl.dataset.theme === "light" ? "light" : "dark", false);
+  if (toggleBtn) {
+    toggleBtn.addEventListener("click", function () {
+      applyTheme(rootEl.dataset.theme === "light" ? "dark" : "light", true);
+    });
+  }
+  // Follow system changes only while visitor has not chosen manually.
+  if (window.matchMedia) {
+    var mq = matchMedia("(prefers-color-scheme: light)");
+    var onSys = function (e) {
+      var saved = null;
+      try { saved = localStorage.getItem("jubair-theme"); } catch (err) {}
+      if (saved !== "light" && saved !== "dark") applyTheme(e.matches ? "light" : "dark", false);
+    };
+    if (mq.addEventListener) mq.addEventListener("change", onSys);
+  }
+
+
   // Mobile navigation toggle
   var burger = document.querySelector(".burger");
   var nav = document.querySelector(".nav nav");
